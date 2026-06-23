@@ -1,0 +1,374 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="EWayBillNo_EWB">
+          <DataField>EWayBillNo_EWB</DataField>
+        </Field>
+        <Field Name="EwbSubSupplyType">
+          <DataField>EwbSubSupplyType</DataField>
+        </Field>
+        <Field Name="DocumentType_EWB">
+          <DataField>DocumentType_EWB</DataField>
+        </Field>
+        <Field Name="PostingDate_EWB">
+          <DataField>PostingDate_EWB</DataField>
+        </Field>
+        <Field Name="IRNNo_EWB">
+          <DataField>IRNNo_EWB</DataField>
+        </Field>
+        <Field Name="CreationDateTime_EWB">
+          <DataField>CreationDateTime_EWB</DataField>
+        </Field>
+        <Field Name="TransactionType_EWB">
+          <DataField>TransactionType_EWB</DataField>
+        </Field>
+        <Field Name="CreatedbyID_EWB">
+          <DataField>CreatedbyID_EWB</DataField>
+        </Field>
+        <Field Name="DocumentNo_EWB">
+          <DataField>DocumentNo_EWB</DataField>
+        </Field>
+        <Field Name="TransMode_EWB">
+          <DataField>TransMode_EWB</DataField>
+        </Field>
+        <Field Name="TransporterID_EWB">
+          <DataField>TransporterID_EWB</DataField>
+        </Field>
+        <Field Name="TransporterName_EWB">
+          <DataField>TransporterName_EWB</DataField>
+        </Field>
+        <Field Name="AmountToCustomer_EWB">
+          <DataField>AmountToCustomer_EWB</DataField>
+        </Field>
+        <Field Name="LocationGSTRegNo_EWB">
+          <DataField>LocationGSTRegNo_EWB</DataField>
+        </Field>
+        <Field Name="ShiptoName_EWB">
+          <DataField>ShiptoName_EWB</DataField>
+        </Field>
+        <Field Name="ShiptoAddress_EWB">
+          <DataField>ShiptoAddress_EWB</DataField>
+        </Field>
+        <Field Name="ShiptoAddress2_EWB">
+          <DataField>ShiptoAddress2_EWB</DataField>
+        </Field>
+        <Field Name="ShiptoCity_EWB">
+          <DataField>ShiptoCity_EWB</DataField>
+        </Field>
+        <Field Name="ShipToSourceType_EWB">
+          <DataField>ShipToSourceType_EWB</DataField>
+        </Field>
+        <Field Name="ShipToSourceNo_EWB">
+          <DataField>ShipToSourceNo_EWB</DataField>
+        </Field>
+        <Field Name="ShipToSourceName_EWB">
+          <DataField>ShipToSourceName_EWB</DataField>
+        </Field>
+        <Field Name="ShiptoGSTRegNo_EWB">
+          <DataField>ShiptoGSTRegNo_EWB</DataField>
+        </Field>
+        <Field Name="ShiptoStateCode_EWB">
+          <DataField>ShiptoStateCode_EWB</DataField>
+        </Field>
+        <Field Name="ShiptoPostCode_EWB">
+          <DataField>ShiptoPostCode_EWB</DataField>
+        </Field>
+        <Field Name="name">
+          <DataField>name</DataField>
+        </Field>
+        <Field Name="EwayBillVaildUpto">
+          <DataField>EwayBillVaildUpto</DataField>
+        </Field>
+        <Field Name="Vaildupto">
+          <DataField>Vaildupto</DataField>
+        </Field>
+        <Field Name="Add">
+          <DataField>Add</DataField>
+        </Field>
+        <Field Name="QRCodeURL_EWB">
+          <DataField>QRCodeURL_EWB</DataField>
+        </Field>
+        <Field Name="add2">
+          <DataField>add2</DataField>
+        </Field>
+        <Field Name="city">
+          <DataField>city</DataField>
+        </Field>
+        <Field Name="TransDocNo_EWB">
+          <DataField>TransDocNo_EWB</DataField>
+        </Field>
+        <Field Name="TransDocDate_EWB">
+          <DataField>TransDocDate_EWB</DataField>
+        </Field>
+        <Field Name="Distance_EWB">
+          <DataField>Distance_EWB</DataField>
+        </Field>
+        <Field Name="QRCodeURLImage_EWB">
+          <DataField>QRCodeURLImage_EWB</DataField>
+        </Field>
+        <Field Name="postcode">
+          <DataField>postcode</DataField>
+        </Field>
+        <Field Name="State">
+          <DataField>State</DataField>
+        </Field>
+        <Field Name="gstno">
+          <DataField>gstno</DataField>
+        </Field>
+        <Field Name="VehicleType_EWB">
+          <DataField>VehicleType_EWB</DataField>
+        </Field>
+        <Field Name="OtherCharge_EWB">
+          <DataField>OtherCharge_EWB</DataField>
+        </Field>
+        <Field Name="OtherCharge_EWBFormat">
+          <DataField>OtherCharge_EWBFormat</DataField>
+        </Field>
+        <Field Name="NettAmount_EWB">
+          <DataField>NettAmount_EWB</DataField>
+        </Field>
+        <Field Name="NettAmount_EWBFormat">
+          <DataField>NettAmount_EWBFormat</DataField>
+        </Field>
+        <Field Name="StateName">
+          <DataField>StateName</DataField>
+        </Field>
+        <Field Name="StateName2">
+          <DataField>StateName2</DataField>
+        </Field>
+        <Field Name="EwayBillQrCodeImage_EWB">
+          <DataField>EwayBillQrCodeImage_EWB</DataField>
+        </Field>
+        <Field Name="EwayBillBarCodeImage_EWB">
+          <DataField>EwayBillBarCodeImage_EWB</DataField>
+        </Field>
+        <Field Name="VehicleNo_EWB">
+          <DataField>VehicleNo_EWB</DataField>
+        </Field>
+        <Field Name="BuyerGSTRegNo">
+          <DataField>BuyerGSTRegNo</DataField>
+        </Field>
+        <Field Name="BuyerTradeName">
+          <DataField>BuyerTradeName</DataField>
+        </Field>
+        <Field Name="BuyerStateName">
+          <DataField>BuyerStateName</DataField>
+        </Field>
+        <Field Name="RupeeSymbol">
+          <DataField>RupeeSymbol</DataField>
+        </Field>
+        <Field Name="DispatchCity_EWB">
+          <DataField>DispatchCity_EWB</DataField>
+        </Field>
+        <Field Name="DispatchName_EWB">
+          <DataField>DispatchName_EWB</DataField>
+        </Field>
+        <Field Name="DispatchAddress1_EWB">
+          <DataField>DispatchAddress1_EWB</DataField>
+        </Field>
+        <Field Name="DispatchAddress2_EWB">
+          <DataField>DispatchAddress2_EWB</DataField>
+        </Field>
+        <Field Name="DispatchPinCode_EWB">
+          <DataField>DispatchPinCode_EWB</DataField>
+        </Field>
+        <Field Name="DispatchState_EWB">
+          <DataField>DispatchState_EWB</DataField>
+        </Field>
+        <Field Name="DispatchEmail_EWB">
+          <DataField>DispatchEmail_EWB</DataField>
+        </Field>
+        <Field Name="InvTransactionType_EWB">
+          <DataField>InvTransactionType_EWB</DataField>
+        </Field>
+        <Field Name="Visible12">
+          <DataField>Visible12</DataField>
+        </Field>
+        <Field Name="Visible13">
+          <DataField>Visible13</DataField>
+        </Field>
+        <Field Name="UnitofMeasureCode_EWBLine">
+          <DataField>UnitofMeasureCode_EWBLine</DataField>
+        </Field>
+        <Field Name="Amount_EWBLine">
+          <DataField>Amount_EWBLine</DataField>
+        </Field>
+        <Field Name="Amount_EWBLineFormat">
+          <DataField>Amount_EWBLineFormat</DataField>
+        </Field>
+        <Field Name="Description2_EWBLine">
+          <DataField>Description2_EWBLine</DataField>
+        </Field>
+        <Field Name="Description_EWBLine">
+          <DataField>Description_EWBLine</DataField>
+        </Field>
+        <Field Name="Quantity_EWBLine">
+          <DataField>Quantity_EWBLine</DataField>
+        </Field>
+        <Field Name="Quantity_EWBLineFormat">
+          <DataField>Quantity_EWBLineFormat</DataField>
+        </Field>
+        <Field Name="ItemNo_EWBLine">
+          <DataField>ItemNo_EWBLine</DataField>
+        </Field>
+        <Field Name="GSTGroupCode_EWBLine">
+          <DataField>GSTGroupCode_EWBLine</DataField>
+        </Field>
+        <Field Name="HSNCode_EWBLine">
+          <DataField>HSNCode_EWBLine</DataField>
+        </Field>
+        <Field Name="TransactionType_EWBLine">
+          <DataField>TransactionType_EWBLine</DataField>
+        </Field>
+        <Field Name="DocumentType_EWBLine">
+          <DataField>DocumentType_EWBLine</DataField>
+        </Field>
+        <Field Name="DocumentNo_EWBLine">
+          <DataField>DocumentNo_EWBLine</DataField>
+        </Field>
+        <Field Name="CessRate_EWBLine">
+          <DataField>CessRate_EWBLine</DataField>
+        </Field>
+        <Field Name="CessRate_EWBLineFormat">
+          <DataField>CessRate_EWBLineFormat</DataField>
+        </Field>
+        <Field Name="ChargesAmount_EWBLine">
+          <DataField>ChargesAmount_EWBLine</DataField>
+        </Field>
+        <Field Name="ChargesAmount_EWBLineFormat">
+          <DataField>ChargesAmount_EWBLineFormat</DataField>
+        </Field>
+        <Field Name="IGSTAmount_EWBLine">
+          <DataField>IGSTAmount_EWBLine</DataField>
+        </Field>
+        <Field Name="IGSTAmount_EWBLineFormat">
+          <DataField>IGSTAmount_EWBLineFormat</DataField>
+        </Field>
+        <Field Name="CGSTAmount_EWBLine">
+          <DataField>CGSTAmount_EWBLine</DataField>
+        </Field>
+        <Field Name="CGSTAmount_EWBLineFormat">
+          <DataField>CGSTAmount_EWBLineFormat</DataField>
+        </Field>
+        <Field Name="SGSTAmount_EWBLine">
+          <DataField>SGSTAmount_EWBLine</DataField>
+        </Field>
+        <Field Name="SGSTAmount_EWBLineFormat">
+          <DataField>SGSTAmount_EWBLineFormat</DataField>
+        </Field>
+        <Field Name="CessNonAdvolVal_EWBLine">
+          <DataField>CessNonAdvolVal_EWBLine</DataField>
+        </Field>
+        <Field Name="CessNonAdvolVal_EWBLineFormat">
+          <DataField>CessNonAdvolVal_EWBLineFormat</DataField>
+        </Field>
+        <Field Name="CessAmount_EWBLine">
+          <DataField>CessAmount_EWBLine</DataField>
+        </Field>
+        <Field Name="CessAmount_EWBLineFormat">
+          <DataField>CessAmount_EWBLineFormat</DataField>
+        </Field>
+        <Field Name="OtherCharg">
+          <DataField>OtherCharg</DataField>
+        </Field>
+        <Field Name="OtherChargFormat">
+          <DataField>OtherChargFormat</DataField>
+        </Field>
+        <Field Name="GST_Per_IGST">
+          <DataField>GST_Per_IGST</DataField>
+        </Field>
+        <Field Name="GST_Per_IGSTFormat">
+          <DataField>GST_Per_IGSTFormat</DataField>
+        </Field>
+        <Field Name="GST_Per_SGST">
+          <DataField>GST_Per_SGST</DataField>
+        </Field>
+        <Field Name="GST_Per_SGSTFormat">
+          <DataField>GST_Per_SGSTFormat</DataField>
+        </Field>
+        <Field Name="GST_Per_CGST">
+          <DataField>GST_Per_CGST</DataField>
+        </Field>
+        <Field Name="GST_Per_CGSTFormat">
+          <DataField>GST_Per_CGSTFormat</DataField>
+        </Field>
+        <Field Name="GST_Text">
+          <DataField>GST_Text</DataField>
+        </Field>
+        <Field Name="DiscountAmount_EWBLine">
+          <DataField>DiscountAmount_EWBLine</DataField>
+        </Field>
+        <Field Name="DiscountAmount_EWBLineFormat">
+          <DataField>DiscountAmount_EWBLineFormat</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

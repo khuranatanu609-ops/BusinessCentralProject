@@ -1,0 +1,371 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="Compname">
+          <DataField>Compname</DataField>
+        </Field>
+        <Field Name="ReportName">
+          <DataField>ReportName</DataField>
+        </Field>
+        <Field Name="LocationGSTRegNo_Table50120">
+          <DataField>LocationGSTRegNo_Table50120</DataField>
+        </Field>
+        <Field Name="EwayBillNo_Table50120">
+          <DataField>EwayBillNo_Table50120</DataField>
+        </Field>
+        <Field Name="EwayBillDate_Table50120">
+          <DataField>EwayBillDate_Table50120</DataField>
+        </Field>
+        <Field Name="EwayBillValidUpto_Table50120">
+          <DataField>EwayBillValidUpto_Table50120</DataField>
+        </Field>
+        <Field Name="TotalGSTAmount_EInvoiceEntries">
+          <DataField>TotalGSTAmount_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="TotalGSTAmount_EInvoiceEntriesFormat">
+          <DataField>TotalGSTAmount_EInvoiceEntriesFormat</DataField>
+        </Field>
+        <Field Name="IGSTAmount_EInvoiceEntries">
+          <DataField>IGSTAmount_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="IGSTAmount_EInvoiceEntriesFormat">
+          <DataField>IGSTAmount_EInvoiceEntriesFormat</DataField>
+        </Field>
+        <Field Name="CGSTAmount_EInvoiceEntries">
+          <DataField>CGSTAmount_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="CGSTAmount_EInvoiceEntriesFormat">
+          <DataField>CGSTAmount_EInvoiceEntriesFormat</DataField>
+        </Field>
+        <Field Name="SGSTAmount_EInvoiceEntries">
+          <DataField>SGSTAmount_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="SGSTAmount_EInvoiceEntriesFormat">
+          <DataField>SGSTAmount_EInvoiceEntriesFormat</DataField>
+        </Field>
+        <Field Name="GSTBaseAmount_EInvoiceEntries">
+          <DataField>GSTBaseAmount_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="GSTBaseAmount_EInvoiceEntriesFormat">
+          <DataField>GSTBaseAmount_EInvoiceEntriesFormat</DataField>
+        </Field>
+        <Field Name="OtherCharge_EInvoiceEntries">
+          <DataField>OtherCharge_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="OtherCharge_EInvoiceEntriesFormat">
+          <DataField>OtherCharge_EInvoiceEntriesFormat</DataField>
+        </Field>
+        <Field Name="RoundOffAmount_EInvoiceEntries">
+          <DataField>RoundOffAmount_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="RoundOffAmount_EInvoiceEntriesFormat">
+          <DataField>RoundOffAmount_EInvoiceEntriesFormat</DataField>
+        </Field>
+        <Field Name="NetAmount_EInvoiceEntries">
+          <DataField>NetAmount_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="NetAmount_EInvoiceEntriesFormat">
+          <DataField>NetAmount_EInvoiceEntriesFormat</DataField>
+        </Field>
+        <Field Name="CessAmount_EInvoiceEntries">
+          <DataField>CessAmount_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="CessAmount_EInvoiceEntriesFormat">
+          <DataField>CessAmount_EInvoiceEntriesFormat</DataField>
+        </Field>
+        <Field Name="QRCodeURLImage_EInvoiceEntries">
+          <DataField>QRCodeURLImage_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="ACKNo_EInvoiceEntries">
+          <DataField>ACKNo_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="ACKDate_EInvoiceEntries">
+          <DataField>ACKDate_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="IRNNo_EInvoiceEntries">
+          <DataField>IRNNo_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="Category">
+          <DataField>Category</DataField>
+        </Field>
+        <Field Name="PostingDate_EInvoiceEntries">
+          <DataField>PostingDate_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="DocumentType_EInvoiceEntries">
+          <DataField>DocumentType_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="DocumentNo_EInvoiceEntries">
+          <DataField>DocumentNo_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="SellerGSTRegistrationNo_EInvoiceEntries">
+          <DataField>SellerGSTRegistrationNo_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="SellerTradeName_EInvoiceEntries">
+          <DataField>SellerTradeName_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="SellerLegelName_EInvoiceEntries">
+          <DataField>SellerLegelName_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="SellerAddress1_EInvoiceEntries">
+          <DataField>SellerAddress1_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="SellerAddress2_EInvoiceEntries">
+          <DataField>SellerAddress2_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="SellerCity_EInvoiceEntries">
+          <DataField>SellerCity_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="SellerPinCode_EInvoiceEntries">
+          <DataField>SellerPinCode_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="SellerState_EInvoiceEntries">
+          <DataField>SellerState_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="SellerLocationCode_EInvoiceEntries">
+          <DataField>SellerLocationCode_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="DispatchLocationCode_EInvoiceEntries">
+          <DataField>DispatchLocationCode_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="DispatchName_EInvoiceEntries">
+          <DataField>DispatchName_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="DispatchAddress1_EInvoiceEntries">
+          <DataField>DispatchAddress1_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="DispatchAddress2_EInvoiceEntries">
+          <DataField>DispatchAddress2_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="DispatchCity_EInvoiceEntries">
+          <DataField>DispatchCity_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="DispatchPinCode_EInvoiceEntries">
+          <DataField>DispatchPinCode_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="DispatchState_EInvoiceEntries">
+          <DataField>DispatchState_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="BuyerCode_EInvoiceEntries">
+          <DataField>BuyerCode_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="BuyerGSTRegistrationNo_EInvoiceEntries">
+          <DataField>BuyerGSTRegistrationNo_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="BuyerTradeName_EInvoiceEntries">
+          <DataField>BuyerTradeName_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="BuyerLegelName_EInvoiceEntries">
+          <DataField>BuyerLegelName_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="BuyerAddress1_EInvoiceEntries">
+          <DataField>BuyerAddress1_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="BuyerAddress2_EInvoiceEntries">
+          <DataField>BuyerAddress2_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="BuyerCity_EInvoiceEntries">
+          <DataField>BuyerCity_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="BuyerPinCode_EInvoiceEntries">
+          <DataField>BuyerPinCode_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="BuyerState_EInvoiceEntries">
+          <DataField>BuyerState_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="ShipCode_EInvoiceEntries">
+          <DataField>ShipCode_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="ShipGSTRegistrationNo_EInvoiceEntries">
+          <DataField>ShipGSTRegistrationNo_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="ShipTradeName_EInvoiceEntries">
+          <DataField>ShipTradeName_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="ShipLegelName_EInvoiceEntries">
+          <DataField>ShipLegelName_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="ShipAddress1_EInvoiceEntries">
+          <DataField>ShipAddress1_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="ShipAddress2_EInvoiceEntries">
+          <DataField>ShipAddress2_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="ShipCity_EInvoiceEntries">
+          <DataField>ShipCity_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="ShipPinCode_EInvoiceEntries">
+          <DataField>ShipPinCode_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="ShipState_EInvoiceEntries">
+          <DataField>ShipState_EInvoiceEntries</DataField>
+        </Field>
+        <Field Name="Description_EInvoiceLineEntries">
+          <DataField>Description_EInvoiceLineEntries</DataField>
+        </Field>
+        <Field Name="HSNCode_EInvoiceLineEntries">
+          <DataField>HSNCode_EInvoiceLineEntries</DataField>
+        </Field>
+        <Field Name="Quantity_EInvoiceLineEntries">
+          <DataField>Quantity_EInvoiceLineEntries</DataField>
+        </Field>
+        <Field Name="Quantity_EInvoiceLineEntriesFormat">
+          <DataField>Quantity_EInvoiceLineEntriesFormat</DataField>
+        </Field>
+        <Field Name="UnitPrice_EInvoiceLineEntries">
+          <DataField>UnitPrice_EInvoiceLineEntries</DataField>
+        </Field>
+        <Field Name="UnitPrice_EInvoiceLineEntriesFormat">
+          <DataField>UnitPrice_EInvoiceLineEntriesFormat</DataField>
+        </Field>
+        <Field Name="Amount_EInvoiceLineEntries">
+          <DataField>Amount_EInvoiceLineEntries</DataField>
+        </Field>
+        <Field Name="Amount_EInvoiceLineEntriesFormat">
+          <DataField>Amount_EInvoiceLineEntriesFormat</DataField>
+        </Field>
+        <Field Name="GSTAmount_EInvoiceLineEntries">
+          <DataField>GSTAmount_EInvoiceLineEntries</DataField>
+        </Field>
+        <Field Name="GSTAmount_EInvoiceLineEntriesFormat">
+          <DataField>GSTAmount_EInvoiceLineEntriesFormat</DataField>
+        </Field>
+        <Field Name="AmounttoCustomer_EInvoiceLineEntries">
+          <DataField>AmounttoCustomer_EInvoiceLineEntries</DataField>
+        </Field>
+        <Field Name="AmounttoCustomer_EInvoiceLineEntriesFormat">
+          <DataField>AmounttoCustomer_EInvoiceLineEntriesFormat</DataField>
+        </Field>
+        <Field Name="IGSTAmount_EInvoiceLineEntries">
+          <DataField>IGSTAmount_EInvoiceLineEntries</DataField>
+        </Field>
+        <Field Name="IGSTAmount_EInvoiceLineEntriesFormat">
+          <DataField>IGSTAmount_EInvoiceLineEntriesFormat</DataField>
+        </Field>
+        <Field Name="CGSTAmount_EInvoiceLineEntries">
+          <DataField>CGSTAmount_EInvoiceLineEntries</DataField>
+        </Field>
+        <Field Name="CGSTAmount_EInvoiceLineEntriesFormat">
+          <DataField>CGSTAmount_EInvoiceLineEntriesFormat</DataField>
+        </Field>
+        <Field Name="SGSTAmount_EInvoiceLineEntries">
+          <DataField>SGSTAmount_EInvoiceLineEntries</DataField>
+        </Field>
+        <Field Name="SGSTAmount_EInvoiceLineEntriesFormat">
+          <DataField>SGSTAmount_EInvoiceLineEntriesFormat</DataField>
+        </Field>
+        <Field Name="OtherChargeAmount_EInvoiceLineEntries">
+          <DataField>OtherChargeAmount_EInvoiceLineEntries</DataField>
+        </Field>
+        <Field Name="OtherChargeAmount_EInvoiceLineEntriesFormat">
+          <DataField>OtherChargeAmount_EInvoiceLineEntriesFormat</DataField>
+        </Field>
+        <Field Name="Unit">
+          <DataField>Unit</DataField>
+        </Field>
+        <Field Name="Discount">
+          <DataField>Discount</DataField>
+        </Field>
+        <Field Name="DiscountFormat">
+          <DataField>DiscountFormat</DataField>
+        </Field>
+        <Field Name="GSTPer">
+          <DataField>GSTPer</DataField>
+        </Field>
+        <Field Name="GSTPerFormat">
+          <DataField>GSTPerFormat</DataField>
+        </Field>
+        <Field Name="CessRate">
+          <DataField>CessRate</DataField>
+        </Field>
+        <Field Name="CessRateFormat">
+          <DataField>CessRateFormat</DataField>
+        </Field>
+        <Field Name="StateCessRate">
+          <DataField>StateCessRate</DataField>
+        </Field>
+        <Field Name="StateCessRateFormat">
+          <DataField>StateCessRateFormat</DataField>
+        </Field>
+        <Field Name="StateCessNonAd">
+          <DataField>StateCessNonAd</DataField>
+        </Field>
+        <Field Name="StateCessNonAdFormat">
+          <DataField>StateCessNonAdFormat</DataField>
+        </Field>
+        <Field Name="DiscountAmount_Table50121">
+          <DataField>DiscountAmount_Table50121</DataField>
+        </Field>
+        <Field Name="DiscountAmount_Table50121Format">
+          <DataField>DiscountAmount_Table50121Format</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

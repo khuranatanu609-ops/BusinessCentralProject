@@ -1,0 +1,227 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="ActRecBag">
+          <DataField>ActRecBag</DataField>
+        </Field>
+        <Field Name="ActRecBagFormat">
+          <DataField>ActRecBagFormat</DataField>
+        </Field>
+        <Field Name="Amount">
+          <DataField>Amount</DataField>
+        </Field>
+        <Field Name="AmountFormat">
+          <DataField>AmountFormat</DataField>
+        </Field>
+        <Field Name="Bag">
+          <DataField>Bag</DataField>
+        </Field>
+        <Field Name="BagFormat">
+          <DataField>BagFormat</DataField>
+        </Field>
+        <Field Name="Date">
+          <DataField>Date</DataField>
+        </Field>
+        <Field Name="Description">
+          <DataField>Description</DataField>
+        </Field>
+        <Field Name="DispatchBag">
+          <DataField>DispatchBag</DataField>
+        </Field>
+        <Field Name="DispatchBagFormat">
+          <DataField>DispatchBagFormat</DataField>
+        </Field>
+        <Field Name="DispatchWeight">
+          <DataField>DispatchWeight</DataField>
+        </Field>
+        <Field Name="DispatchWeightFormat">
+          <DataField>DispatchWeightFormat</DataField>
+        </Field>
+        <Field Name="DispatchedWieght">
+          <DataField>DispatchedWieght</DataField>
+        </Field>
+        <Field Name="DispatchedWieghtFormat">
+          <DataField>DispatchedWieghtFormat</DataField>
+        </Field>
+        <Field Name="DocumentNo">
+          <DataField>DocumentNo</DataField>
+        </Field>
+        <Field Name="FillAmount">
+          <DataField>FillAmount</DataField>
+        </Field>
+        <Field Name="FillAmountFormat">
+          <DataField>FillAmountFormat</DataField>
+        </Field>
+        <Field Name="FillWeight">
+          <DataField>FillWeight</DataField>
+        </Field>
+        <Field Name="FillWeightFormat">
+          <DataField>FillWeightFormat</DataField>
+        </Field>
+        <Field Name="FilledBag">
+          <DataField>FilledBag</DataField>
+        </Field>
+        <Field Name="FilledBagFormat">
+          <DataField>FilledBagFormat</DataField>
+        </Field>
+        <Field Name="FilledPercentage">
+          <DataField>FilledPercentage</DataField>
+        </Field>
+        <Field Name="FilledPercentageFormat">
+          <DataField>FilledPercentageFormat</DataField>
+        </Field>
+        <Field Name="INTRASIT">
+          <DataField>INTRASIT</DataField>
+        </Field>
+        <Field Name="INTRASITFormat">
+          <DataField>INTRASITFormat</DataField>
+        </Field>
+        <Field Name="LineNo">
+          <DataField>LineNo</DataField>
+        </Field>
+        <Field Name="Name">
+          <DataField>Name</DataField>
+        </Field>
+        <Field Name="PONo">
+          <DataField>PONo</DataField>
+        </Field>
+        <Field Name="PendingAmount">
+          <DataField>PendingAmount</DataField>
+        </Field>
+        <Field Name="PendingAmountFormat">
+          <DataField>PendingAmountFormat</DataField>
+        </Field>
+        <Field Name="PendingBag">
+          <DataField>PendingBag</DataField>
+        </Field>
+        <Field Name="PendingBagFormat">
+          <DataField>PendingBagFormat</DataField>
+        </Field>
+        <Field Name="PendingWeight">
+          <DataField>PendingWeight</DataField>
+        </Field>
+        <Field Name="PendingWeightFormat">
+          <DataField>PendingWeightFormat</DataField>
+        </Field>
+        <Field Name="Rate">
+          <DataField>Rate</DataField>
+        </Field>
+        <Field Name="RateFormat">
+          <DataField>RateFormat</DataField>
+        </Field>
+        <Field Name="ReceiptWieght">
+          <DataField>ReceiptWieght</DataField>
+        </Field>
+        <Field Name="ReceiptWieghtFormat">
+          <DataField>ReceiptWieghtFormat</DataField>
+        </Field>
+        <Field Name="SerialNo">
+          <DataField>SerialNo</DataField>
+        </Field>
+        <Field Name="ShortaagedWieght">
+          <DataField>ShortaagedWieght</DataField>
+        </Field>
+        <Field Name="ShortaagedWieghtFormat">
+          <DataField>ShortaagedWieghtFormat</DataField>
+        </Field>
+        <Field Name="Status">
+          <DataField>Status</DataField>
+        </Field>
+        <Field Name="VendorNo">
+          <DataField>VendorNo</DataField>
+        </Field>
+        <Field Name="Weight">
+          <DataField>Weight</DataField>
+        </Field>
+        <Field Name="WeightFormat">
+          <DataField>WeightFormat</DataField>
+        </Field>
+        <Field Name="itemNo">
+          <DataField>itemNo</DataField>
+        </Field>
+        <Field Name="truckNo">
+          <DataField>truckNo</DataField>
+        </Field>
+        <Field Name="Driver">
+          <DataField>Driver</DataField>
+        </Field>
+        <Field Name="Vendor_No_">
+          <DataField>Vendor_No_</DataField>
+        </Field>
+        <Field Name="VendorName">
+          <DataField>VendorName</DataField>
+        </Field>
+        <Field Name="VendorStateName">
+          <DataField>VendorStateName</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>

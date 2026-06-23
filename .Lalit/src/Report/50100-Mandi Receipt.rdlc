@@ -1,0 +1,353 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="DataSource">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString />
+      </ConnectionProperties>
+      <rd:SecurityType>None</rd:SecurityType>
+    </DataSource>
+  </DataSources>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <Height>2in</Height>
+        <Style />
+      </Body>
+      <Width>6.5in</Width>
+      <Page>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <Code>Public Function BlankZero(ByVal Value As Decimal)
+    if Value = 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankPos(ByVal Value As Decimal)
+    if Value &gt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankZeroAndPos(ByVal Value As Decimal)
+    if Value &gt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNeg(ByVal Value As Decimal)
+    if Value &lt; 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+
+Public Function BlankNegAndZero(ByVal Value As Decimal)
+    if Value &lt;= 0 then
+        Return ""
+    end if
+    Return Value
+End Function
+</Code>
+  <Language>=User!Language</Language>
+  <ConsumeContainerWhitespace>true</ConsumeContainerWhitespace>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>0eeb6585-38ae-40f1-885b-8d50088d51b4</rd:ReportID>
+  <DataSets>
+    <DataSet Name="DataSet_Result">
+      <Fields>
+        <Field Name="PartyName">
+          <DataField>PartyName</DataField>
+        </Field>
+        <Field Name="Remark">
+          <DataField>Remark</DataField>
+        </Field>
+        <Field Name="partyAddrees">
+          <DataField>partyAddrees</DataField>
+        </Field>
+        <Field Name="partyAddrees2">
+          <DataField>partyAddrees2</DataField>
+        </Field>
+        <Field Name="PartGstNo">
+          <DataField>PartGstNo</DataField>
+        </Field>
+        <Field Name="PartyCity">
+          <DataField>PartyCity</DataField>
+        </Field>
+        <Field Name="PartySTate">
+          <DataField>PartySTate</DataField>
+        </Field>
+        <Field Name="CompInfo_Name">
+          <DataField>CompInfo_Name</DataField>
+        </Field>
+        <Field Name="CompInfo_Name2">
+          <DataField>CompInfo_Name2</DataField>
+        </Field>
+        <Field Name="CompInfo_Address">
+          <DataField>CompInfo_Address</DataField>
+        </Field>
+        <Field Name="CompInfo_Address2">
+          <DataField>CompInfo_Address2</DataField>
+        </Field>
+        <Field Name="CompInfo_City">
+          <DataField>CompInfo_City</DataField>
+        </Field>
+        <Field Name="CompInfo_PhoneNo">
+          <DataField>CompInfo_PhoneNo</DataField>
+        </Field>
+        <Field Name="StateCodeGST">
+          <DataField>StateCodeGST</DataField>
+        </Field>
+        <Field Name="CompInfo_StateCode">
+          <DataField>CompInfo_StateCode</DataField>
+        </Field>
+        <Field Name="location_Name">
+          <DataField>location_Name</DataField>
+        </Field>
+        <Field Name="CompInfo_Picture">
+          <DataField>CompInfo_Picture</DataField>
+        </Field>
+        <Field Name="SrNo">
+          <DataField>SrNo</DataField>
+        </Field>
+        <Field Name="Posting_Date">
+          <DataField>Posting_Date</DataField>
+        </Field>
+        <Field Name="CompanyGstNo">
+          <DataField>CompanyGstNo</DataField>
+        </Field>
+        <Field Name="CompanyPan">
+          <DataField>CompanyPan</DataField>
+        </Field>
+        <Field Name="compFSSAIno">
+          <DataField>compFSSAIno</DataField>
+        </Field>
+        <Field Name="CompIECNO">
+          <DataField>CompIECNO</DataField>
+        </Field>
+        <Field Name="CompStateCode">
+          <DataField>CompStateCode</DataField>
+        </Field>
+        <Field Name="CompanyStateName">
+          <DataField>CompanyStateName</DataField>
+        </Field>
+        <Field Name="AverageRate_DailyBuyItemheader">
+          <DataField>AverageRate_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="AverageRate_DailyBuyItemheaderFormat">
+          <DataField>AverageRate_DailyBuyItemheaderFormat</DataField>
+        </Field>
+        <Field Name="DriverName_DailyBuyItemheader">
+          <DataField>DriverName_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="ItemNo_DailyBuyItemheader">
+          <DataField>ItemNo_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="Name_DailyBuyItemheader">
+          <DataField>Name_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="No_DailyBuyItemheader">
+          <DataField>No_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="NoSeries_DailyBuyItemheader">
+          <DataField>NoSeries_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="PONo_DailyBuyItemheader">
+          <DataField>PONo_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="SerialNo_DailyBuyItemheader">
+          <DataField>SerialNo_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="SystemCreatedAt_DailyBuyItemheader">
+          <DataField>SystemCreatedAt_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="SystemCreatedBy_DailyBuyItemheader">
+          <DataField>SystemCreatedBy_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="SystemId_DailyBuyItemheader">
+          <DataField>SystemId_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="SystemModifiedAt_DailyBuyItemheader">
+          <DataField>SystemModifiedAt_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="SystemModifiedBy_DailyBuyItemheader">
+          <DataField>SystemModifiedBy_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="TotalAmount_DailyBuyItemheader">
+          <DataField>TotalAmount_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="TotalAmount_DailyBuyItemheaderFormat">
+          <DataField>TotalAmount_DailyBuyItemheaderFormat</DataField>
+        </Field>
+        <Field Name="TotalWeight_DailyBuyItemheader">
+          <DataField>TotalWeight_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="TotalWeight_DailyBuyItemheaderFormat">
+          <DataField>TotalWeight_DailyBuyItemheaderFormat</DataField>
+        </Field>
+        <Field Name="VehicleNo_DailyBuyItemheader">
+          <DataField>VehicleNo_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="VendorName_DailyBuyItemheader">
+          <DataField>VendorName_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="VendorNo_DailyBuyItemheader">
+          <DataField>VendorNo_DailyBuyItemheader</DataField>
+        </Field>
+        <Field Name="ActRecBag_DailyBuyItemline">
+          <DataField>ActRecBag_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="ActRecBag_DailyBuyItemlineFormat">
+          <DataField>ActRecBag_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="Amount_DailyBuyItemline">
+          <DataField>Amount_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="Amount_DailyBuyItemlineFormat">
+          <DataField>Amount_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="Bag_DailyBuyItemline">
+          <DataField>Bag_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="Bag_DailyBuyItemlineFormat">
+          <DataField>Bag_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="Date_DailyBuyItemline">
+          <DataField>Date_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="Weight">
+          <DataField>Weight</DataField>
+        </Field>
+        <Field Name="WeightFormat">
+          <DataField>WeightFormat</DataField>
+        </Field>
+        <Field Name="Description_DailyBuyItemline">
+          <DataField>Description_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="DispatchBag_DailyBuyItemline">
+          <DataField>DispatchBag_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="DispatchBag_DailyBuyItemlineFormat">
+          <DataField>DispatchBag_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="DispatchWeight_DailyBuyItemline">
+          <DataField>DispatchWeight_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="DispatchWeight_DailyBuyItemlineFormat">
+          <DataField>DispatchWeight_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="DispatchedWieght_DailyBuyItemline">
+          <DataField>DispatchedWieght_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="DispatchedWieght_DailyBuyItemlineFormat">
+          <DataField>DispatchedWieght_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="DocumentNo_DailyBuyItemline">
+          <DataField>DocumentNo_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="FillAmount_DailyBuyItemline">
+          <DataField>FillAmount_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="FillAmount_DailyBuyItemlineFormat">
+          <DataField>FillAmount_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="FillWeight_DailyBuyItemline">
+          <DataField>FillWeight_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="FillWeight_DailyBuyItemlineFormat">
+          <DataField>FillWeight_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="FilledBag_DailyBuyItemline">
+          <DataField>FilledBag_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="FilledBag_DailyBuyItemlineFormat">
+          <DataField>FilledBag_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="FilledPercentage_DailyBuyItemline">
+          <DataField>FilledPercentage_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="FilledPercentage_DailyBuyItemlineFormat">
+          <DataField>FilledPercentage_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="INTRASIT_DailyBuyItemline">
+          <DataField>INTRASIT_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="INTRASIT_DailyBuyItemlineFormat">
+          <DataField>INTRASIT_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="itemNo_DailyBuyItemline">
+          <DataField>itemNo_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="LineNo_DailyBuyItemline">
+          <DataField>LineNo_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="Name_DailyBuyItemline">
+          <DataField>Name_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="PendingAmount_DailyBuyItemline">
+          <DataField>PendingAmount_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="PendingAmount_DailyBuyItemlineFormat">
+          <DataField>PendingAmount_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="PendingBag_DailyBuyItemline">
+          <DataField>PendingBag_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="PendingBag_DailyBuyItemlineFormat">
+          <DataField>PendingBag_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="PendingWeight_DailyBuyItemline">
+          <DataField>PendingWeight_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="PendingWeight_DailyBuyItemlineFormat">
+          <DataField>PendingWeight_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="PONo_DailyBuyItemline">
+          <DataField>PONo_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="Rate_DailyBuyItemline">
+          <DataField>Rate_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="Rate_DailyBuyItemlineFormat">
+          <DataField>Rate_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="ReceiptWieght_DailyBuyItemline">
+          <DataField>ReceiptWieght_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="ReceiptWieght_DailyBuyItemlineFormat">
+          <DataField>ReceiptWieght_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="SerialNo_DailyBuyItemline">
+          <DataField>SerialNo_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="ShortaagedWieght_DailyBuyItemline">
+          <DataField>ShortaagedWieght_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="ShortaagedWieght_DailyBuyItemlineFormat">
+          <DataField>ShortaagedWieght_DailyBuyItemlineFormat</DataField>
+        </Field>
+        <Field Name="VendorNo_DailyBuyItemline">
+          <DataField>VendorNo_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="Weight_DailyBuyItemline">
+          <DataField>Weight_DailyBuyItemline</DataField>
+        </Field>
+        <Field Name="Weight_DailyBuyItemlineFormat">
+          <DataField>Weight_DailyBuyItemlineFormat</DataField>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DataSource</DataSourceName>
+        <CommandText />
+      </Query>
+    </DataSet>
+  </DataSets>
+</Report>
